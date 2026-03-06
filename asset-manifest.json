@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Donaghadee-tyres/static/css/main.c1a6b962.css",
-    "main.js": "/Donaghadee-tyres/static/js/main.d0c7209b.js",
+    "main.js": "/Donaghadee-tyres/static/js/main.c6b6147e.js",
     "index.html": "/Donaghadee-tyres/index.html",
     "main.c1a6b962.css.map": "/Donaghadee-tyres/static/css/main.c1a6b962.css.map",
-    "main.d0c7209b.js.map": "/Donaghadee-tyres/static/js/main.d0c7209b.js.map"
+    "main.c6b6147e.js.map": "/Donaghadee-tyres/static/js/main.c6b6147e.js.map"
   },
   "entrypoints": [
     "static/css/main.c1a6b962.css",
-    "static/js/main.d0c7209b.js"
+    "static/js/main.c6b6147e.js"
   ]
 }
